@@ -5,6 +5,8 @@ on:
     - cron: '31 11 * * *'
   workflow_dispatch:
 
+permissions:
+  contents: write
 env:
   UPSTREAM_ORG: "kubernetes"
   UPSTREAM_REPO: "kubernetes"
